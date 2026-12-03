@@ -31,7 +31,7 @@ def test_vector(path: Path):
 
 def test_the_standards_own_example_conforms():
     doc = (ROOT / "standard/RESPONSE-ENVELOPE-STANDARD-v1.2.md").read_text()
-    examples = re.findall(r"```json\n(.*?)```", doc, re.S)
+    examples = re.findall(r"```json\n(.*?)```", doc, re.DOTALL)
     assert examples
     for example in examples:
         Draft202012Validator(SCHEMA).validate(json.loads(example))

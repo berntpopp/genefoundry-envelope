@@ -40,7 +40,7 @@ The object is structural, not a display convention:
 
   > **Amendment, 2026-07-15 (v1.1a).** The original wording required the literal to be declared
   > *in the tool's output schema*, full stop. That is unsatisfiable for a tool which, under
-  > [TOOL-SURFACE-BUDGET-STANDARD-v1](TOOL-SURFACE-BUDGET-STANDARD-v1.md) rule 3, publishes **no**
+  > [TOOL-SURFACE-BUDGET-STANDARD-v1](https://github.com/berntpopp/genefoundry-router/blob/main/docs/TOOL-SURFACE-BUDGET-STANDARD-v1.md) rule 3, publishes **no**
   > `outputSchema` at all — the two standards contradicted each other, and litvar-link hit the
   > contradiction head-on while satisfying both in spirit.
   >
@@ -179,7 +179,7 @@ artifact body (`BadGzipFile`/decode errors) and log only the exception class.
 ## Adoption and compatibility
 
 The machine-readable completeness source is
-[`docs/conformance/untrusted-text-inventory.yml`](conformance/untrusted-text-inventory.yml). Each
+[`docs/conformance/untrusted-text-inventory.yml`](https://github.com/berntpopp/genefoundry-router/blob/main/docs/conformance/untrusted-text-inventory.yml). Each
 fleet backend is present even before adoption. `audit-pending` rows deliberately retain sentinel
 tool/pointer values until a backend PR cites exact source evidence; a verified backend with no
 external free-text surface uses `classification: no-untrusted-text` plus an evidence path.
